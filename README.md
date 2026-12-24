@@ -20,6 +20,7 @@ One plugin list link for all of my FFXIV Dalamud plugins: add it once, and every
 
 <table>
 <tr><td><a href="https://github.com/NeonGhostCinnamon/WillOBars"><img src="https://raw.githubusercontent.com/NeonGhostCinnamon/WillOBars/HEAD/images/icon.png" alt="Will-o-Bars icon" width="200"></a></td><td><b><a href="https://github.com/NeonGhostCinnamon/WillOBars">Will-o-Bars</a></b><br>Shows or hides each hotbar by your own rules: job, combat, weapon drawn, mounted, crafting or gathering, duty type, zone, weather, city or sanctuary, and party. Combine conditions with "and"/"or", add "if, else" cases, keep a bar separate per job, and restore earlier hotbar backups. <code>/willobars</code></td></tr>
+<tr><td><a href="https://github.com/NeonGhostCinnamon/WillOLantern"><img src="https://raw.githubusercontent.com/NeonGhostCinnamon/WillOLantern/HEAD/images/icon.png" alt="Will-o-Lantern icon" width="200"></a></td><td><b><a href="https://github.com/NeonGhostCinnamon/WillOLantern">Will-o-Lantern</a></b><br>Puts a list beside the world map: NPCs, monsters, hunt marks, FATEs, aether currents, gathering and fishing spots. Tick what you want to mark it on the map, then go there, farm, gather or fish. <code>/lantern</code></td></tr>
 <tr><td><a href="https://github.com/NeonGhostCinnamon/WillOMuter"><img src="https://raw.githubusercontent.com/NeonGhostCinnamon/WillOMuter/HEAD/images/icon.png" alt="Will-o-Muter icon" width="200"></a></td><td><b><a href="https://github.com/NeonGhostCinnamon/WillOMuter">Will-o-Muter</a></b><br>Mutes certain people, emotes and crowd noise. Put players on a MuteList (their emotes, footsteps and skill sounds), keep friends safe on a WhiteList, mute whole races or genders, pick emotes to mute for everyone, and quiet the ambient sounds when a crowd gathers. Add people by right-clicking them, also in Chat 2. <code>/willomuter</code></td></tr>
 <tr><td><a href="https://github.com/NeonGhostCinnamon/WillOPatchwisp"><img src="https://raw.githubusercontent.com/NeonGhostCinnamon/WillOPatchwisp/HEAD/images/icon.png" alt="Will-o-Patchwisp icon" width="200"></a></td><td><b><a href="https://github.com/NeonGhostCinnamon/WillOPatchwisp">Will-o-Patchwisp</a></b><br>Shows what changed after your plugins update, with clickable links and older updates from GitHub. Checks all your plugin lists for new versions and lets you pick which ones to update, right from the window. <code>/patchwisp</code></td></tr>
 </table>
@@ -33,7 +34,7 @@ One plugin list link for all of my FFXIV Dalamud plugins: add it once, and every
    https://raw.githubusercontent.com/NeonGhostCinnamon/WillOPlugins/HEAD/repo.json
    ```
 
-3. Type `/xlplugins` and install any of [**Will-o-Bars**](https://github.com/NeonGhostCinnamon/WillOBars), [**Will-o-Muter**](https://github.com/NeonGhostCinnamon/WillOMuter) and [**Will-o-Patchwisp**](https://github.com/NeonGhostCinnamon/WillOPatchwisp).
+3. Type `/xlplugins` and install any of [**Will-o-Bars**](https://github.com/NeonGhostCinnamon/WillOBars), [**Will-o-Lantern**](https://github.com/NeonGhostCinnamon/WillOLantern), [**Will-o-Muter**](https://github.com/NeonGhostCinnamon/WillOMuter) and [**Will-o-Patchwisp**](https://github.com/NeonGhostCinnamon/WillOPatchwisp).
 
 ## AI Disclosure
 
